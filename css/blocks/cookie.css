@@ -1,0 +1,46 @@
+.cookie {
+  position: absolute;
+  width: 360px;
+  height: 150px;
+  background-color: #1d252d;
+  bottom: -100px;
+  right: -140px;
+}
+
+.cookie__exit {
+  display: inline-block;
+  height: 20px;
+  margin-top: 2%;
+  margin-left: 93%;
+  cursor: pointer;
+}
+
+.cookie_description {
+  position: relative;
+  margin-left: -314px;
+  margin-top: -2px;
+  font-family: "IBM Plex Sans";
+  font-weight: 300;
+  font-style: Light;
+  font-size: 12px;
+  line-height: 15px;
+  letter-spacing: 0%;
+  color: #ffffff;
+  max-width: 308px;
+}
+
+.cookie__about {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px 100px;
+  margin-left: -240px;
+  background-color: #d6d2c4;
+  border-radius: 40px;
+  width: 65px;
+  cursor: pointer;
+}
+
+.cookie_description a {
+  text-decoration: underline;
+}

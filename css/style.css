@@ -9,4 +9,9 @@
 
 @import "blocks/header.css";
 @import "blocks/footer.css";
-
+@import "blocks/page-content.css";
+@import "blocks/contacts.css";
+@import "blocks/vacancy.css";
+@import "blocks/resume.css";
+@import "blocks/input.css";
+@import "blocks/cookie.css";
